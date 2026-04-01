@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fast Food Corner</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-yellow-50 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-red-500 text-white p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">🍔 Fast Food Corner</h1>
+    <div class="space-x-4">
+      <a href="#home" class="hover:underline">Home</a>
+      <a href="#menu" class="hover:underline">Menu</a>
+      <a href="#about" class="hover:underline">About</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="text-center py-16 bg-gradient-to-r from-red-400 to-yellow-400 text-white">
+    <h2 class="text-4xl font-bold mb-4">Welcome to Fast Food Corner 🍕</h2>
+    <p class="text-lg mb-6">Delicious food delivered to your mood 😋</p>
+    <a href="#menu" class="bg-white text-red-500 px-6 py-3 rounded-full font-semibold shadow-lg hover:bg-gray-100">
+      View Menu
+    </a>
+  </section>
+
+  <!-- Food Gallery -->
+  <section class="p-6 grid grid-cols-1 md:grid-cols-6 gap-4">
+    <img src="p3.webp" class="rounded-xl shadow-lg">
+    <img src="b3.jpeg" class="rounded-xl shadow-lg">
+    <img src="s1.jpeg" class="rounded-xl shadow-lg">
+    <img src="b2.jpg" class="rounded-xl shadow-lg">
+    <img src="https://images.unsplash.com/photo-1581636625402-29b2a704ef13" class="rounded-xl shadow-lg">
+  </section>
+
+  <!-- Offers Section -->
+  <section class="text-center bg-green-100 p-6">
+    <h2 class="text-2xl font-bold mb-3">🔥 Special Offers 🔥</h2>
+    <p>🍕 Buy 1 Pizza Get 1 Free</p>
+    <p>🍔 Combo: Burger + Fries + Coke @ ₹199</p>
+    <p>🌯 20% OFF on all Frankies</p>
+  </section>
+
+  <!-- Delivery Section -->
+  <section class="text-center p-6">
+    <h2 class="text-2xl font-bold mb-2">🚚 Fast Delivery Available</h2>
+    <p>We deliver hot & fresh food at your doorstep in 30 minutes!</p>
+  </section>
+
+  <!-- Menu Title -->
+  <div id="menu" class="text-center text-3xl font-bold mt-10">
+    🍽️ Our Menu
+  </div>
+
+  <!-- Menu Section -->
+  <section class="p-6 flex justify-center">
+
+    <div class="bg-white w-full max-w-md rounded-2xl shadow-xl p-6 border-4 border-red-300">
+
+      <!-- Pizza -->
+      <div class="mb-2 pt-3 bg-blue-50 p-3 rounded-xl shadow border border-blue-200">
+        <img src="p2.jpeg" class="rounded-lg mb-2 shadow">
+        <h2 class="text-xl font-bold">🍕 Pizza</h2>
+        <p class="text-gray-700">Margherita ₹149</p>
+        <p class="text-gray-700">Farmhouse ₹199</p>
+        <p class="text-gray-700">Cheese Burst ₹249</p>
+      </div>
+
+      <!-- Burger -->
+      <div class="mb-2 pt-3 bg-blue-50 p-3 rounded-xl shadow border border-blue-150">
+        <img src="b4.jpg" class="rounded-lg mb-2 shadow">
+        <h2 class="text-xl font-bold">🍔 Burger</h2>
+        <p class="text-gray-700">Veg ₹99</p>
+        <p class="text-gray-700">Cheese ₹129</p>
+        <p class="text-gray-700">Double Patty ₹179</p>
+      </div>
+
+      <!-- Sandwich -->
+      <div class="mb-2 pt-3 bg-blue-50 p-3 rounded-xl shadow border border-blue-200">
+        <img src="s2.jpeg" class="rounded-lg mb-2 shadow"
+        <h2 class="text-xl font-bold">🥪 Sandwich</h2>
+        <p class="text-gray-700">Veg ₹79</p>
+        <p class="text-gray-700">Grilled ₹109</p>
+        <p class="text-gray-700">Cheese ₹129</p>
+      </div>
+
+      <!-- Frankie -->
+      <div class="mb-2 pt-3 bg-blue-50 p-3 rounded-xl shadow border border-blue-200">
+        <img src="f1.jpeg" class="rounded-lg mb-2 shadow">
+        <h2 class="text-xl font-bold">🌯 Frankie</h2>
+        <p class="text-gray-700">Veg ₹89</p>
+        <p class="text-gray-700">Paneer ₹119</p>
+        <p class="text-gray-700">Cheese ₹139</p>
+      </div>
+
+      <!-- Cold Drinks -->
+      <div class="mb-2 pt-3 bg-blue-50 p-3 rounded-xl shadow border border-blue-200">
+        <img src="https://images.unsplash.com/photo-1581636625402-29b2a704ef13" class="rounded-lg mb-2 shadow w-32 mx-auto">
+        <h2 class="text-xl font-bold">🥤 Cold Drinks</h2>
+        <p class="text-gray-700">Coca Cola ₹40</p>
+        <p class="text-gray-700">Pepsi ₹40</p>
+        <p class="text-gray-700">Sprite ₹40</p>
+        <p class="text-gray-700">Cold Coffee ₹80</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="bg-white p-8 mt-10 text-center shadow-inner">
+    <h2 class="text-3xl font-bold mb-4">👨‍🍳 About Us</h2>
+    <p class="text-gray-700 max-w-2xl mx-auto">
+      Welcome to <b>Fast Food Corner</b>! We serve fresh, tasty, and affordable fast food made with love ❤️.
+      Our mission is to deliver delicious meals quickly while maintaining quality and hygiene.
+      Whether it's pizza, burgers, sandwiches, or frankies — we make sure every bite makes you happy 😋.
+    </p>
+    <p class="mt-4 text-gray-600">📍 Serving happiness since 2026 | 🚚 Fast Delivery Available</p>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section id="contact" class="bg-yellow-100 p-8 mt-10 text-center">
+    <h2 class="text-3xl font-bold mb-4">📞 Contact Us</h2>
+    <p class="text-gray-700 mb-2">📍 Address: Ostwal Nagari, front of U.S. English Academy School, Shop No. 4, Nallasopara East - 401209</p>
+    <p class="text-gray-700 mb-2">📱 Phone: <a href="tel:+917387179148" class="text-blue-600 underline">+91 7387179148</a> / <a href="tel:+918080573171" class="text-blue-600 underline">8080573171</a></p>
+    <p class="text-gray-700 mb-4">📧 Email: <a href="mailto:bhoomijaiswal60@gmail.com" class="text-blue-600 underline">bhoomijaiswal60@gmail.com</a></p>
+
+    <!-- Contact Form -->
+    <form action="mailto:bhoomijaiswal60@gmail.com" method="post" enctype="text/plain" class="max-w-md mx-auto">
+      <input type="text" placeholder="Your Name" class="w-full p-2 mb-3 border rounded-lg">
+      <input type="email" placeholder="Your Email" class="w-full p-2 mb-3 border rounded-lg">
+      <textarea placeholder="Your Message" class="w-full p-2 mb-3 border rounded-lg"></textarea>
+      <button class="bg-red-500 text-white px-6 py-2 rounded-lg">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer Art -->
+  <div class="text-center text-xl mt-6">
+    🍟🍔🍕🌯🥤
+    <p class="mt-2">"Good Food = Good Mood" 😋</p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center p-4 mt-6">
+    © 2026 Fast Food Corner | Made with ❤️
+  </footer>
+
+</body>
+</html>
